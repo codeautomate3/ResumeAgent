@@ -1,0 +1,10 @@
+# Compiled Python
+__pycache__/
+*.py[cod]
+
+# Built index contains resume PII (phone, email, address); rebuild locally
+index/chunks.json
+
+# Local environment / OS clutter
+.env
+.DS_Store
